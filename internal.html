@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f7ff;
+            text-align: center;
+        }
+        h1 { color: darkblue; margin-top: 30px; }
+        .description { color: darkgreen; font-size: 20px; }
+        .box {
+            background-color: white;
+            border: 2px solid blue;
+            padding: 20px;
+            margin: 30px auto;
+            width: 60%;
+            border-radius: 10px;
+        }
+        .box h2 { color: crimson; }
+        .box p { font-size: 18px; line-height: 1.6; }
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Internal CSS Example</h1>
+    <p class="description">This webpage is styled using Internal CSS.</p>
+    <div class="box">
+        <h2>About Internal CSS</h2>
+        <p>
+            Internal CSS is written inside the &lt;style&gt; tag
+            within the &lt;head&gt; section of an HTML document.
+        </p>
+    </div>
+</body>
+</html>
